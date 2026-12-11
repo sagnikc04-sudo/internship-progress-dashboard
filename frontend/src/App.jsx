@@ -19,7 +19,7 @@ import {
 const COLUMNS = [
   { key: "todo", label: "To Do" },
   { key: "in_progress", label: "In Progress" },
-  { key: "review", label: "In Review" },
+  { key: "in_review", label: "In Review" },
   { key: "done", label: "Done" },
 ];
 
